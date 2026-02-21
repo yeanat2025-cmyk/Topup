@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+<div class="header">
+    <div>
+        <h2 id="user-name">User Name</h2>
+        <p id="user-mobile">+8801XXXXXXXXX</p>
+    </div>
+    <div class="balance-box">
+        <p>Balance</p>
+        <h3 id="user-balance">0 ৳</h3>
+        <button id="recharge-btn">Recharge Now</button>
+    </div>
+</div>
+
+<div class="services">
+    <button class="service-btn" id="mobile-recharge">📱 Mobile Recharge</button>
+    <button class="service-btn" id="send-money">💸 Send Money</button>
+    <button class="service-btn" id="bank-transfer">🏦 Bank Transfer</button>
+</div>
+
+<div class="bottom-nav">
+    <button class="nav-btn" id="nav-home">🏠 Home</button>
+    <button class="nav-btn" id="nav-message">💬 Message</button>
+    <button class="nav-btn" id="nav-profile">👤 Profile</button>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+<script src="firebase.js"></script>
+<script src="home.js"></script>
+</body>
+</html>
